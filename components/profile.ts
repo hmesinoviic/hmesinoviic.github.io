@@ -1,0 +1,42 @@
+// Edit this single file when you add a new project or change contact details.
+export const profile={
+  name:'Hasan Mesinovic',
+  email:'hasan.mesinovic@icloud.com',
+  github:'https://github.com/hmesinoviic',
+  linkedin:'https://linkedin.com/in/hasan-mesinovic-71026a296',
+  location:'Bosnia & Herzegovina',
+};
+export const projects=[
+ {
+  title:'JobTrack',
+  type:'Full-stack web application',
+  description:'A workspace that turns the chaos of a job search into a clear, manageable pipeline. Track applications, interviews, and progress from one dashboard.',
+  tags:['Next.js','TypeScript','Supabase','PostgreSQL','Recharts'],
+  image:'/projects/dark.png',
+  repository:'https://github.com/hmesinoviic/jobtrack',
+  // Add your exact Vercel URL here after deploying JobTrack.
+  liveUrl:'',
+  highlights:['CRUD with persistent demo data and optional cloud storage','Kanban stages with drag-and-drop and accessible status controls','Calendar, analytics, interview conversion and CSV export','Optional email authentication and PostgreSQL row-level security'],
+  gallery:[
+    {src:'/projects/dark.png',label:'Dark dashboard'},
+    {src:'/projects/dashboard.png',label:'Light dashboard'},
+    {src:'/projects/board.png',label:'Kanban board'},
+    {src:'/projects/calendar.png',label:'Interview calendar'}
+  ],
+ }
+] as const;
+export const education={
+ title:'Software Engineering',
+ organization:'University of Zenica · Faculty of Polytechnic',
+ period:'Oct 2023 – Present',
+ description:'Undergraduate studies focused on web technologies, object-oriented programming, relational databases, software testing and system analysis.'
+};
+export const experience=[
+ {title:'IT Intern / Trainee',organization:'BH Telecom · Zenica, Bosnia & Herzegovina',period:'Mar 2026',description:'Assisted with routine IT activities and gained exposure to telecommunications systems and IT infrastructure.'},
+ {title:'Postal Delivery Worker (Seasonal)',organization:'Deutsche Post · Germany',period:'Jul 2024 – Sep 2026',description:'Managed delivery routes independently, organized parcels and correspondence, and communicated with customers while meeting daily deadlines.'}
+];
+export const skills=[
+ {title:'Web development',items:['JavaScript','TypeScript','React','Next.js','HTML & CSS']},
+ {title:'Backend & databases',items:['C#','.NET','EF Core','SQL Server','PostgreSQL','Supabase']},
+ {title:'Tools & fundamentals',items:['Git & GitHub','OOP','Software testing','VS Code','Vercel']}
+];
