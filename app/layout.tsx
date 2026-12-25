@@ -9,5 +9,5 @@ export const metadata:Metadata={
  openGraph:{type:'website',title:'Hasan Mesinovic — Software Engineering Portfolio',description:'Projects, skills and experience of Hasan Mesinovic.'},
 };
 export default function RootLayout({children}:{children:React.ReactNode}){
- return <html lang="en"><body>{children} <script defer src="http://127.0.0.1:3000/metricflow.js" data-site="mf_488410a6478d56bc83fac529fc3ddf78"></script></body></html>;
+ return <html lang="en"><body>{children} <script defer src="https://metricflow-q9493agb8-hmesinoviic.vercel.app/metricflow.js" data-site="mf_c6ea4640c193bb329d46f1e80e6fce53"></script></body></html>;
 }
