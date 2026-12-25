@@ -189,3 +189,6 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
 @media(max-width:800px){.badge-bottom{bottom:2%}}
 @media(max-width:560px){.orbit-outer{width:80%}.badge-bottom{bottom:-1%}.tech-visual{margin-bottom:8px}}
 .work-foot{justify-content:flex-end}
+.project-card + .project-card {
+    margin-top: 40px;
+}
