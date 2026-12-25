@@ -23,7 +23,28 @@ export const projects=[
     {src:'/projects/board.png',label:'Kanban board'},
     {src:'/projects/calendar.png',label:'Interview calendar'}
   ],
- }
+ },
+ {
+  title: 'NovaShop',
+  type: 'Full-stack e-commerce application',
+  description: 'A modern electronics webshop featuring product management, shopping cart, wishlist, checkout and an admin dashboard.',
+  tags: ['Next.js', 'React', 'TypeScript', 'Supabase', 'PostgreSQL'],
+  image: '/projects/novashop-storefront.png',
+  repository: 'https://github.com/hmesinoviic/novashop',
+  liveUrl: '',
+  highlights: [
+    'Product catalog with search and filtering',
+    'Shopping cart and wishlist',
+    'Checkout and order management',
+    'Admin dashboard with inventory management'
+  ],
+  gallery: [
+    { src: '/projects/novashop-storefront.png', label: 'Storefront' },
+    { src: '/projects/novashop-catalog.png', label: 'Product catalog' },
+    { src: '/projects/novashop-admin.png', label: 'Admin dashboard' },
+    { src: '/projects/novashop-product.png', label: 'Product details' }
+  ]
+}
 ] as const;
 export const education={
  title:'Software Engineering',
