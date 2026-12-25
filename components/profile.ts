@@ -44,7 +44,30 @@ export const projects=[
     { src: '/projects/novashop-admin.png', label: 'Admin dashboard' },
     { src: '/projects/novashop-product.png', label: 'Product details' }
   ]
-}
+},
+{
+  title: 'MetricFlow',
+  type: 'Full-stack web analytics platform',
+  description: 'A privacy-minded analytics platform that tracks real website traffic, visitor sessions, pageviews, traffic sources and devices through a custom tracking script.',
+  tags: ['Next.js', 'TypeScript', 'Supabase', 'PostgreSQL', 'Recharts', 'REST API'],
+  image: '/projects/metricflow.png',
+  repository: 'https://github.com/hmesinoviic/metricflow',
+  liveUrl: 'https://metricflow-self.vercel.app/',
+  highlights: [
+    'Real website traffic tracking',
+    'Custom JavaScript tracking script and REST API',
+    'Supabase authentication and PostgreSQL database',
+    'Multi-website analytics dashboard',
+    'Interactive charts and automatic data refresh',
+    'Production deployment on Vercel'
+  ],
+  gallery: [
+    { src: '/projects/metricflow.png', label: 'Analytics dashboard' },
+    { src: '/projects/metricflow-light.png', label: 'Light mode' },
+    { src: '/projects/metricflow-install.png', label: 'Tracking integration' },
+    { src: '/projects/metricflow-mobile.png', label: 'Mobile dashboard' }
+  ]
+},
 ] as const;
 export const education={
  title:'Software Engineering',
