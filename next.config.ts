@@ -1,3 +1,14 @@
-import type {NextConfig} from 'next';
-const config:NextConfig={reactStrictMode:true};
-export default config;
+import type { NextConfig } from "next";
+
+const nextConfig: NextConfig = {
+  reactStrictMode: true,
+  ...(process.env.GITHUB_PAGES === "true"
+    ? {
+        output: "export" as const,
+        trailingSlash: true,
+        images: { unoptimized: true },
+      }
+    : {}),
+};
+
+export default nextConfig;
