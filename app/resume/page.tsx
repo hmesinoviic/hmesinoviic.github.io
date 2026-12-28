@@ -3,7 +3,24 @@ import Link from 'next/link';
 import {ArrowLeft} from 'lucide-react';
 import {profile,education,experience,skills,projects} from '@/components/profile';
 import PrintButton from '@/components/print-button';
-export const metadata:Metadata={title:'Résumé'};
+export const metadata: Metadata = {
+  title: 'Resume & CV - Software Engineering',
+
+  description:
+    'View the resume of Hasan Mesinovic (Hasan Mešinović), including education, technical skills, IT internship experience, software development projects and professional experience.',
+
+  alternates: {
+    canonical: '/resume/',
+  },
+
+  openGraph: {
+    title: 'Hasan Mesinovic | Resume & CV',
+    description:
+      'Education, technical skills, projects and professional experience.',
+    url: '/resume/',
+    type: 'website',
+  },
+};
 export default function Resume(){
  return <main className="resume-page">
  <div className="resume-actions"><Link href="/"><ArrowLeft size={16}/> Back to portfolio</Link><PrintButton/></div>
