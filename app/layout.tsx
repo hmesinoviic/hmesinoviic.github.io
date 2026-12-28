@@ -59,11 +59,7 @@ export default function RootLayout({
       <body>
         {children}
 
-        <Script
-          src="https://metricflow-self.vercel.app/metricflow.js"
-          data-site="mf_c6ea4640c193bb329d46f1e80e6fce53"
-          strategy="afterInteractive"
-        />
+        <script defer src="https://metricflow-self.vercel.app/metricflow.js" data-site="mf_8c336c1e538e73deafcecfeb84c5958c"></script>
       </body>
     </html>
   );
