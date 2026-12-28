@@ -1,9 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://hmesinoviic.github.io/</loc>
+    <loc>https://hmesinovic.dev/</loc>
   </url>
   <url>
-    <loc>https://hmesinoviic.github.io/resume/</loc>
+    <loc>https://hmesinovic.dev/resume/</loc>
+  </url>
+  <url>
+    <loc>https://hmesinovic.dev/#work/</loc>
+  </url>
+  <url>
+    <loc>https://hmesinovic.dev/#experience/</loc>
+  </url>
+  <url>
+    <loc>https://hmesinovic.dev/#about/</loc>
+  </url>
+  <url>
+    <loc>https://hmesinovic.dev/#contact/</loc>
   </url>
 </urlset>
