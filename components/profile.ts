@@ -8,6 +8,26 @@ export const profile={
 };
 export const projects=[
   {
+    title: 'DocuMind AI',
+    type: 'AI document search',
+    description: 'Upload a document, ask a question and check the passages behind the answer. Try the demo with a sample employee handbook.',
+    tags: ['C# / ASP.NET Core', 'Python / FastAPI', 'Next.js', 'PostgreSQL', 'pgvector', 'Docker'],
+    image: '/projects/documind-answer.png',
+    repository: 'https://github.com/hmesinoviic/DocuMind',
+    liveUrl: 'https://documind.hmesinovic.dev/',
+    highlights: [
+      'Extract text from PDF, DOCX, TXT and Markdown files with FastAPI',
+      'Rank passages with pgvector and cite them in AI answers',
+      'Keep documents and conversation history separate for each account',
+      'Show matching excerpts when the language model is unavailable'
+    ],
+    gallery: [
+      {src: '/projects/documind-answer.png', label: 'Answer and sources'},
+      {src: '/projects/documind-dashboard.png', label: 'Document workspace'},
+      {src: '/projects/documind-mobile.png', label: 'Mobile workspace'}
+    ]
+  },
+  {
     
   title: 'MetricFlow',
   type: 'Full-stack web analytics platform',
@@ -83,6 +103,6 @@ export const experience=[
 ];
 export const skills=[
  {title:'Web development',items:['JavaScript','TypeScript','React','Next.js','HTML & CSS']},
- {title:'Backend & databases',items:['C#','.NET','EF Core','SQL Server','PostgreSQL','Supabase']},
- {title:'Tools & fundamentals',items:['Git & GitHub','OOP','Software testing','VS Code','Vercel']}
+ {title:'Backend & databases',items:['C#','.NET','EF Core','Python','FastAPI','SQL Server','PostgreSQL','Supabase']},
+ {title:'Tools & fundamentals',items:['Git & GitHub','OOP','Software testing','VS Code','Docker','Vercel']}
 ];
