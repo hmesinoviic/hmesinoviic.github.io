@@ -79,7 +79,7 @@ export const education={
 };
 export const experience=[
  {title:'IT Intern / Trainee',organization:'BH Telecom · Zenica, Bosnia & Herzegovina',period:'Mar 2026',description:'Assisted with routine IT activities and gained exposure to telecommunications systems and IT infrastructure.'},
- {title:'Postal Delivery Worker (Seasonal)',organization:'Deutsche Post · Germany',period:'Jul 2024 – Sep 2026',description:'Managed delivery routes independently, organized parcels and correspondence, and communicated with customers while meeting daily deadlines.'}
+ {title:'Postal Delivery Worker (Seasonal)',organization:'Deutsche Post · Germany',period:'Summers 2024 - 2026',description:'Managed delivery routes independently, organized parcels and correspondence, and communicated with customers while meeting daily deadlines.'}
 ];
 export const skills=[
  {title:'Web development',items:['JavaScript','TypeScript','React','Next.js','HTML & CSS']},
