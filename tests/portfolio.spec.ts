@@ -3,7 +3,7 @@ test('desktop navigation, project gallery, contact links, resume',async({page})=
  const errors:string[]=[];
  page.on('pageerror',e=>errors.push(e.message));
  await page.goto('/');
- await expect(page.getByRole('heading',{name:'Building software with purpose.'})).toBeVisible();
+ await expect(page.getByRole('heading',{name:'Hasan Mesinovic.'})).toBeVisible();
  await page.getByRole('link',{name:'Explore my work'}).click();
  await page.locator('.project-card').filter({hasText:'JobTrack'}).getByRole('button',{name:'Explore project'}).click();
  const dialog=page.getByRole('dialog');
@@ -21,7 +21,7 @@ test('desktop navigation, project gallery, contact links, resume',async({page})=
  await expect(page.getByRole('heading',{name:'Hasan Mesinovic'})).toBeVisible();
  await expect(page.getByRole('button',{name:'Print / save as PDF'})).toBeVisible();
  await page.getByRole('link',{name:'Back to portfolio'}).click();
- await expect(page.getByRole('heading',{name:'Building software with purpose.'})).toBeVisible();
+ await expect(page.getByRole('heading',{name:'Hasan Mesinovic.'})).toBeVisible();
  expect(errors).toEqual([]);
 });
 test.describe('mobile',()=>{

@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import '@fontsource-variable/space-grotesk';
 import '@fontsource-variable/manrope';
 import './globals.css';
-import Script from 'next/script';
+const isPreview = process.env.PORTFOLIO_PREVIEW === 'true';
 
 export const metadata: Metadata = {
   metadataBase: new URL(
@@ -22,11 +22,11 @@ export const metadata: Metadata = {
   publisher: 'Hasan Mesinovic',
 
   robots: {
-    index: true,
-    follow: true,
+    index: !isPreview,
+    follow: !isPreview,
     googleBot: {
-      index: true,
-      follow: true,
+      index: !isPreview,
+      follow: !isPreview,
       'max-image-preview': 'large',
       'max-snippet': -1,
     },
@@ -59,7 +59,7 @@ export default function RootLayout({
       <body>
         {children}
 
-        <script defer src="https://metricflow-self.vercel.app/metricflow.js" data-site="mf_8c336c1e538e73deafcecfeb84c5958c"></script>
+        {!isPreview && <script defer src="https://metricflow-self.vercel.app/metricflow.js" data-site="mf_8c336c1e538e73deafcecfeb84c5958c"></script>}
       </body>
     </html>
   );

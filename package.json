@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "typecheck": "tsc --noEmit",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "preview": "node scripts/preview.mjs"
   },
   "engines": {
     "node": ">=22.0.0"

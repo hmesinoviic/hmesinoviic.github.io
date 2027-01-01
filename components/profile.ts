@@ -28,6 +28,17 @@ export const projects=[
     ]
   },
   {
+    title: 'BalkanTools',
+    type: 'Online productivity toolkit',
+    description: 'Free browser-based calculators, PDF utilities, QR code tools and image utilities for everyday tasks.',
+    tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Cloudflare'],
+    image: '',
+    repository: '',
+    liveUrl: 'https://balkantools.me/',
+    highlights: ['Browser-based tools without account registration', 'Responsive multilingual interface', 'Privacy-conscious local processing', 'Published on Cloudflare with a custom domain'],
+    gallery: []
+  },
+  {
     
   title: 'MetricFlow',
   type: 'Full-stack web analytics platform',
@@ -102,7 +113,10 @@ export const experience=[
  {title:'Postal Delivery Worker (Seasonal)',organization:'Deutsche Post · Germany',period:'Summers 2024 - 2026',description:'Managed delivery routes independently, organized parcels and correspondence, and communicated with customers while meeting daily deadlines.'}
 ];
 export const skills=[
- {title:'Web development',items:['JavaScript','TypeScript','React','Next.js','HTML & CSS']},
- {title:'Backend & databases',items:['C#','.NET','EF Core','Python','FastAPI','SQL Server','PostgreSQL','Supabase']},
- {title:'Tools & fundamentals',items:['Git & GitHub','OOP','Software testing','VS Code','Docker','Vercel']}
+ {title:'Frontend',items:['React','Next.js','TypeScript','JavaScript','HTML & CSS','Tailwind CSS']},
+ {title:'Backend & APIs',items:['C# / .NET','ASP.NET Core','Python','FastAPI','REST APIs','Node.js']},
+ {title:'Databases',items:['PostgreSQL','SQL Server','SQL','Entity Framework Core','Supabase','pgvector']},
+ {title:'AI & Automation',items:['LLM integration','Document processing','Vector search','Retrieval-augmented generation']},
+ {title:'Cloud & DevOps',items:['Git & GitHub','Docker','Vercel','Cloudflare','GitHub Pages']},
+ {title:'Mobile & Fundamentals',items:['.NET MAUI','XAML','OOP','Software testing','VS Code']}
 ];
